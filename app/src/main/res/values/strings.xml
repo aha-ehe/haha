@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SoftwareDiagnosticTool</string>
+    <string name="btn_initiate_trace">INITIATE TRACE</string>
+    <string name="btn_finalized_save">FINALIZED &amp; SAVE LOG</string>
+</resources>
